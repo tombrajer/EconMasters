@@ -100,8 +100,8 @@ function Registrations({ data, exporting, onExport, onLock }: { data: Loaded; ex
         <table>
           <caption className="visually-hidden">Registered teams, {registrations.length} of {capacity}</caption>
           <thead><tr><th scope="col" className="numeric">#</th><th scope="col">Team</th><th scope="col">School</th><th scope="col">Members</th><th scope="col">Captain</th><th scope="col">Email</th><th scope="col" className="numeric">Registered</th></tr></thead>
-          <tbody>{registrations.map(entry => <tr key={entry.id}>
-            <td className="numeric">{entry.slot}</td><th scope="row">{entry.team}</th><td>{entry.school}</td><td>{entry.members.join(', ')}</td><td>{entry.captain}</td>
+          <tbody>{registrations.map((entry, index) => <tr key={entry.id}>
+            <td className="numeric">{index + 1}</td><th scope="row">{entry.team}</th><td>{entry.school}</td><td>{entry.members.join(', ')}</td><td>{entry.captain}</td>
             <td className="admin-email"><a href={`mailto:${entry.email}`}>{entry.email}</a></td><td className="numeric"><time dateTime={entry.createdAt}>{entry.createdAt.slice(0, 10)}</time></td>
           </tr>)}</tbody>
         </table>

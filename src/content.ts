@@ -40,7 +40,6 @@ export const schedule = [
   { time: 'Round 2', title: 'Case Challenge', detail: 'Solve the case, present to the judges', key: true },
   { time: 'Judging', title: 'Panel deliberation' },
   { time: 'Results', title: 'Winners announced' },
-  { time: '16:00', title: 'Closing' },
 ];
 export const fields = [
   { title: 'Team information', fields: [
