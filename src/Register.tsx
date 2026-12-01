@@ -196,6 +196,14 @@ export function Register() {
             <div className="team-review"><div><strong>{values.team}</strong><p>{values.school}</p><p>{['m1', 'm2', 'm3'].map(name => values[name]).filter(Boolean).join(', ')}</p></div><button type="button" className="text-link" onClick={() => move(0)}>Edit team</button></div>
             <div className="form-fields">{contactFields.map(field)}</div>
             <details className="optional-fields"><summary>Additional details <span>Optional</span><span className="disclosure-icon" aria-hidden="true" /></summary><div className="form-fields">{optionalFields.map(field)}</div></details>
+            <section className="registration-fee" aria-labelledby="registration-fee-title">
+              <h2 id="registration-fee-title">Registration fee</h2>
+              <p><strong>€50</strong> per participant</p>
+              <p>€150 per team of three.</p>
+              <h3>Payment arrangements</h3>
+              <p>The registration fee can be paid either individually by participants or by their school on behalf of the team.</p>
+              <p>Payment is arranged separately after registration. No immediate payment is required.</p>
+            </section>
             <div className="reg-consent">
               <input type="checkbox" id="consent" name="consent" checked={values.consent === 'yes'} required aria-invalid={!!errors.consent} aria-describedby={errors.consent ? 'consent-error' : undefined} onChange={event => change('consent', event.target.checked ? 'yes' : '')} />
               <label htmlFor="consent">I have read the <a href="/privacy" target="_blank" rel="noreferrer">privacy notice</a>, and my teammates know their details are being shared with the organisers.</label>
